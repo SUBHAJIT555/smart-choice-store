@@ -1,0 +1,76 @@
+// Site toast styles — uses theme CSS variables from SCSS :root
+
+.scs-toast {
+  --toastify-toast-width: 360px;
+  --toastify-toast-top: 1.25rem;
+  --toastify-toast-right: 1.25rem;
+  --toastify-color-success: var(--tp-theme-primary);
+  --toastify-color-error: #DC2626;
+  --toastify-color-light: var(--tp-common-white);
+  --toastify-text-color-light: var(--tp-common-black);
+  --toastify-color-progress-success: var(--tp-theme-primary);
+  --toastify-color-progress-error: #DC2626;
+  padding: 0;
+}
+
+.scs-toast .Toastify__toast-container {
+  width: var(--toastify-toast-width);
+}
+
+.scs-toast .Toastify__toast {
+  border-radius: 12px;
+  box-shadow: 0 10px 40px rgba(12, 74, 110, 0.12);
+  border: 1px solid rgba(14, 116, 144, 0.08);
+  padding: 14px 16px;
+  min-height: 56px;
+}
+
+.scs-toast .Toastify__toast--success {
+  background: var(--toastify-color-light);
+  color: var(--toastify-text-color-light);
+}
+
+.scs-toast .Toastify__toast--error {
+  background: var(--toastify-color-light);
+  color: var(--toastify-text-color-light);
+}
+
+.scs-toast .Toastify__toast-icon {
+  width: 28px;
+  margin-inline-end: 12px;
+}
+
+.scs-toast .Toastify__toast--success .Toastify__toast-icon {
+  color: var(--toastify-color-success);
+}
+
+.scs-toast .Toastify__toast--error .Toastify__toast-icon {
+  color: var(--toastify-color-error);
+}
+
+.scs-toast-body {
+  font-size: 0.9375rem;
+  font-weight: 500;
+  line-height: 1.4;
+  padding: 0;
+}
+
+.scs-toast .Toastify__close-button {
+  color: var(--tp-text-1);
+  opacity: 1;
+  align-self: center;
+}
+
+.scs-toast .Toastify__close-button:hover {
+  color: var(--tp-common-black);
+}
+
+.scs-toast .Toastify__progress-bar {
+  height: 3px;
+  border-radius: 0 0 12px 12px;
+}
+
+.scs-toast .Toastify__toast::before,
+.scs-toast .Toastify__toast::after {
+  display: none !important;
+}
