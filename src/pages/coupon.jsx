@@ -1,21 +1,20 @@
 import React from "react";
-import SEO from "@/components/seo";
 import { seoDescriptions } from "@/data/seo-descriptions";
-import HeaderTwo from "@/layout/headers/header-2";
-import Footer from "@/layout/footers/footer";
-import Wrapper from "@/layout/wrapper";
-import CommonBreadcrumb from "@/components/breadcrumb/common-breadcrumb";
+import LegalPageLayout from "@/components/terms/legal-page-layout";
 import CouponArea from "@/components/coupon/coupon-area";
 
 const CouponPage = () => {
   return (
-    <Wrapper>
-      <SEO pageTitle="Coupon" description={seoDescriptions.coupon} />
-      <HeaderTwo style_2={true} />
-      <CommonBreadcrumb title="Grab Best Offer" subtitle="Coupon" />
-      <CouponArea />
-      <Footer primary_style={true} />
-    </Wrapper>
+    <LegalPageLayout
+      pageTitle="Coupons & offers"
+      description={seoDescriptions.coupon}
+      breadcrumbLabel="Coupons"
+      lead="Save more on your next order with active promo codes from Smart Choice Store."
+    >
+      <div className="scs-coupon-page">
+        <CouponArea />
+      </div>
+    </LegalPageLayout>
   );
 };
 

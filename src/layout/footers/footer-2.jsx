@@ -3,7 +3,7 @@ import Image from "next/image";
 import Link from "next/link";
 import contactInfo, { siteInfo } from "@/data/contact-info";
 import { Email, Location } from "@/svg";
-import logo from "@assets/img/logo/logo.svg";
+import logo from "@assets/img/logo/logo.png";
 import pay from "@assets/img/footer/footer-pay.png";
 import { submitToApi } from "@/lib/submit-api";
 import { notifyError, notifySuccess } from "@/utils/toast";
@@ -51,7 +51,7 @@ const FooterTwo = () => {
           <div className="scs-footer__grid">
             <div className="scs-footer__brand">
               <Link href="/" className="scs-footer__logo">
-                <Image src={logo} alt={siteInfo.companyName} width={160} height={42} />
+                <Image src={logo} alt={siteInfo.companyName} width={169} height={80} />
               </Link>
               <p className="scs-footer__tagline">{siteInfo.tagline}</p>
 

@@ -13,6 +13,13 @@
   z-index: 999;
 }
 
+/* Brand logo — Smart Choice Store mark */
+.tp-header-area .logo img {
+  width: auto;
+  height: clamp(2rem, 4.5vw, 2.75rem);
+  max-width: min(11rem, 42vw);
+}
+
 /* Transparent header over teal-glow hero (cart, shop, checkout, contact) */
 [class*="scs-"][class*="-page__top-inner"] .tp-header-area.tp-header-transparent {
   position: relative;

@@ -22,8 +22,9 @@ set_exception_handler(function ($e) {
 // --- CORS ---
 $origin  = $_SERVER['HTTP_ORIGIN'] ?? '';
 $allowed = [
-    'https://supreme-cart.com',
-    'https://www.supreme-cart.com',
+    'https://smart-choice-store.com',
+    'https://www.smart-choice-store.com',
+    'http://localhost:3000',
 ];
 if ($origin && in_array($origin, $allowed, true)) {
     header("Access-Control-Allow-Origin: $origin");
@@ -148,14 +149,15 @@ $smtpPass = $_ENV['SMTP_PASS'];
 $smtpPort = $_ENV['SMTP_PORT'];
 $smtpSecure = $_ENV['SMTP_SECURE'];
 
-$toAddresses = [['aditya@baharnani.com', 'Aditya Baharnani']];
+$brandName = $_ENV['BRAND_NAME'] ?? 'Smart Choice Store';
+$contactTo = $_ENV['CONTACT_TO_EMAIL'] ?? 'info@smart-choice-store.com';
+$toAddresses = [[$contactTo, $brandName]];
 $fromEmail = $smtpUser;
-$fromName  = 'Snap Gears Website';
+$fromName  = $brandName . ' Website';
 
 // --- Brand styling ---
-$brandName = 'Supreme Cart';
-$tagline   = 'Where Innovation Meets Excellence.';
-$brandColor = '#0a2540';
+$tagline   = $_ENV['BRAND_TAGLINE'] ?? 'Smart picks for every need — quality products, delivered with care.';
+$brandColor = '#0E7490';
 $muted = '#6b7280';
 $bg = '#f9fafb';
 $cardBg = '#ffffff';

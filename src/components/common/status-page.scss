@@ -1,0 +1,208 @@
+/* Shared status / utility pages (404, mail success) */
+
+.scs-status-page {
+  padding: clamp(2rem, 4vw, 3rem) 1.25rem clamp(3rem, 6vw, 4.5rem);
+}
+
+.scs-status-page__inner {
+  max-width: 36rem;
+  margin: 0 auto;
+}
+
+.scs-status-page__card {
+  padding: clamp(1.75rem, 3vw, 2.5rem);
+  border: 1px solid #e2e8f0;
+  border-radius: 1.25rem;
+  background: #fff;
+  box-shadow: 0 12px 40px rgba(15, 23, 42, 0.06);
+  text-align: center;
+}
+
+.scs-status-page__card--error {
+  max-width: 32rem;
+  margin: 0 auto;
+}
+
+.scs-status-page__icon {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 3.5rem;
+  height: 3.5rem;
+  margin-bottom: 1rem;
+  border-radius: 999px;
+  background: rgba(20, 184, 166, 0.12);
+  color: #0d9488;
+  font-size: 1.5rem;
+}
+
+.scs-status-page__thumb {
+  margin-bottom: 1rem;
+}
+
+.scs-status-page__thumb img {
+  width: auto;
+  height: auto;
+  max-width: 100%;
+}
+
+.scs-status-page__title {
+  margin: 0 0 0.75rem;
+  color: #0c4a6e;
+  font-family: var(--tp-ff-heading);
+  font-size: clamp(1.25rem, 2.5vw, 1.5rem);
+  font-weight: 700;
+  line-height: 1.3;
+}
+
+.scs-status-page__text {
+  margin: 0 0 1.5rem;
+  color: #64748b;
+  font-size: 0.9375rem;
+  line-height: 1.65;
+}
+
+.scs-status-page__text a {
+  color: var(--tp-theme-primary);
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.scs-status-page__text a:hover {
+  text-decoration: underline;
+}
+
+.scs-status-page__actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+  justify-content: center;
+}
+
+.scs-status-page__btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 2.75rem;
+  padding: 0 1.25rem;
+  border-radius: 999px;
+  font-size: 0.875rem;
+  font-weight: 600;
+  text-decoration: none;
+  transition: background 0.2s ease, color 0.2s ease, border-color 0.2s ease;
+}
+
+.scs-status-page__btn--primary {
+  background: var(--tp-theme-primary);
+  color: #fff;
+}
+
+.scs-status-page__btn--primary:hover {
+  background: #0c6b82;
+  color: #fff;
+}
+
+.scs-status-page__btn--ghost {
+  border: 1px solid #cbd5e1;
+  color: #0c4a6e;
+  background: #fff;
+}
+
+.scs-status-page__btn--ghost:hover {
+  border-color: var(--tp-theme-primary);
+  color: var(--tp-theme-primary);
+}
+
+/* 404 page shell */
+.scs-error-page__top {
+  position: relative;
+  z-index: 100;
+  width: 100%;
+  background: #fff;
+  overflow: hidden;
+}
+
+.scs-error-page__top-glow {
+  position: absolute;
+  inset: 0;
+  z-index: 0;
+  pointer-events: none;
+  background-image: radial-gradient(125% 125% at 50% 90%, #ffffff 40%, #14b8a6 100%);
+  background-size: 100% 100%;
+}
+
+.scs-error-page__top-inner {
+  position: relative;
+  z-index: 1;
+  padding-top: clamp(0.75rem, 2vw, 1.25rem);
+}
+
+.scs-error-page__hero {
+  padding: clamp(6.25rem, 16vw, 9rem) 1.25rem clamp(2rem, 4vw, 2.5rem);
+  border-bottom: 1px solid rgba(226, 232, 240, 0.6);
+}
+
+.scs-error-page__hero-inner {
+  max-width: 80rem;
+  margin: 0 auto;
+}
+
+.scs-error-page__breadcrumb {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.35rem 0.5rem;
+  margin-bottom: 1rem;
+  font-size: 0.8125rem;
+}
+
+.scs-error-page__breadcrumb a {
+  color: #64748b;
+  text-decoration: none;
+  transition: color 0.2s ease;
+}
+
+.scs-error-page__breadcrumb a:hover {
+  color: var(--tp-theme-primary);
+}
+
+.scs-error-page__breadcrumb span[aria-hidden="true"] {
+  color: #cbd5e1;
+}
+
+.scs-error-page__breadcrumb span:last-child {
+  color: var(--tp-theme-primary);
+  font-weight: 600;
+}
+
+.scs-error-page__title {
+  margin: 0;
+  color: #0c4a6e;
+  font-family: var(--tp-ff-heading);
+  font-size: clamp(1.75rem, 3.5vw, 2.25rem);
+  font-weight: 700;
+  letter-spacing: -0.02em;
+}
+
+.scs-error-page__lead {
+  max-width: 40rem;
+  margin: 0.75rem 0 0;
+  color: #64748b;
+  font-size: 0.9375rem;
+  line-height: 1.65;
+}
+
+.scs-error-page__body {
+  position: relative;
+  z-index: 1;
+  background: linear-gradient(180deg, #f8fafc 0%, #fff 100%);
+}
+
+.scs-coupon-page {
+  padding: clamp(1.5rem, 3vw, 2rem) 0 clamp(2rem, 4vw, 3rem);
+}
+
+.scs-coupon-page .tp-coupon-area {
+  padding-bottom: 0 !important;
+  background: transparent;
+}

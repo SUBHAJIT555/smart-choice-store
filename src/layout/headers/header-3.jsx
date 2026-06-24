@@ -4,8 +4,8 @@ import React, { useState } from 'react';
 import { useRouter } from 'next/router';
 import { useDispatch, useSelector } from 'react-redux';
 // internal
-import logo_white from '@assets/img/logo/logo-white.svg';
-import logo_dark from '@assets/img/logo/logo.svg';
+import logo_white from '@assets/img/logo/logo-white.png';
+import logo_dark from '@assets/img/logo/logo.png';
 import { CartTwo, Menu, Search, WishlistTwo } from '@/svg';
 import Menus from './header-com/menus';
 import useSticky from '@/hooks/use-sticky';
@@ -14,6 +14,7 @@ import OffCanvas from '@/components/common/off-canvas';
 import CartMiniSidebar from '@/components/common/cart-mini-sidebar';
 import useCartInfo from '@/hooks/use-cart-info';
 import { openCartMini } from '@/redux/features/cartSlice';
+import { siteInfo } from '@/data/contact-info';
 
 const HeaderThree = () => {
   const router = useRouter();
@@ -35,8 +36,22 @@ const HeaderThree = () => {
                 <div className="col-xl-2 col-lg-2 col-6">
                   <div className="logo">
                     <Link href="/">
-                      <Image className="logo-light" src={logo_white} alt="logo" />
-                      <Image className="logo-dark" src={logo_dark} alt="logo" />
+                      <Image
+                        className="logo-light"
+                        src={logo_white}
+                        alt={siteInfo.companyName}
+                        width={169}
+                        height={80}
+                        priority
+                      />
+                      <Image
+                        className="logo-dark"
+                        src={logo_dark}
+                        alt={siteInfo.companyName}
+                        width={169}
+                        height={80}
+                        priority
+                      />
                     </Link>
                   </div>
                 </div>

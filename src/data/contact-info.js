@@ -6,6 +6,7 @@
 export const siteInfo = {
   companyName: 'Smart Choice Store',
   domain: 'smart-choice-store.com',
+  siteUrl: 'https://smart-choice-store.com',
   tagline: 'Smart picks for every need — quality products, delivered with care.',
 };
 

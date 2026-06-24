@@ -11,21 +11,24 @@ const FAQPage = () => {
   return (
     <Wrapper>
       <SEO pageTitle="FAQ" description={seoDescriptions.faq} />
-      <div className="tb-faq-page__top">
-        <HeaderThree />
-        <section className="tb-faq-page__hero">
-          <div className="tb-faq-page__hero-inner">
-            <nav className="tb-faq-page__breadcrumb" aria-label="Breadcrumb">
-              <Link href="/">Home</Link>
-              <span aria-hidden="true">/</span>
-              <span>FAQ</span>
-            </nav>
-            <h1 className="tb-faq-page__title">Frequently asked questions</h1>
-            <p className="tb-faq-page__lead">
-              Quick answers about quotes, delivery, payments, and getting help from our team.
-            </p>
-          </div>
-        </section>
+      <div className="scs-faq-page__top">
+        <div className="scs-faq-page__top-glow" aria-hidden="true" />
+        <div className="scs-faq-page__top-inner">
+          <HeaderThree />
+          <section className="scs-faq-page__hero">
+            <div className="scs-faq-page__hero-inner">
+              <nav className="scs-faq-page__breadcrumb" aria-label="Breadcrumb">
+                <Link href="/">Home</Link>
+                <span aria-hidden="true">/</span>
+                <span>FAQ</span>
+              </nav>
+              <h1 className="scs-faq-page__title">Frequently asked questions</h1>
+              <p className="scs-faq-page__lead">
+                Quick answers about orders, delivery, payments, and getting help from our team.
+              </p>
+            </div>
+          </section>
+        </div>
       </div>
       <FaqArea />
       <FooterTwo />

@@ -87,7 +87,7 @@
 
         //Email Header
 
-        $head = " /// Theme_Pure Shofy HTML \\\ ";
+        $head = " /// Smart Choice Store HTML \\\ ";
 
 
 
